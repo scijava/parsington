@@ -57,7 +57,7 @@ In your POM `<dependencies>`:
 <dependency>
   <groupId>org.scijava</groupId>
   <artifactId>parsington</artifactId>
-  <version>3.0.0</version>
+  <version>4.0.0</version>
 </dependency>
 ```
 
